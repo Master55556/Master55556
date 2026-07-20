@@ -55,4 +55,3 @@ Sou apaixonado pela área da segurança digital, com um foco prático em testes 
 | **Perfil Global** | ![GitHub Licença](https://img.shields.io/badge/Status-Ativo-success?style=flat-square) |
 | **Seguidores** | ![Seguidores](https://img.shields.io/github/followers/Master55556?style=flat-square&color=blue) |
 | **Estrelas nos Repositórios** | ![Estrelas](https://img.shields.io/github/stars/Master55556?style=flat-square&color=yellow) |
-| **Visualizações no Perfil** | ![Views](https://api.visitorbadge.io/api/visitors?page=github.com.Master55556&label=VISITAS&color=green&style=flat-square) |

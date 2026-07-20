@@ -115,8 +115,11 @@ Sou apaixonado pela área da segurança digital, com um foco prático em testes 
   
 ---
 
-###  Estatísticas
+### Resumo de Atividade no GitHub
 
-![As Minhas Estatísticas](https://github-readme-stats.vercel.app/api?username=Master55556&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br)
-
-![As Minhas Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=Master55556&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=6)
+| Métrica | Badge |
+| :--- | :--- |
+| **Perfil Global** | ![GitHub Licença](https://img.shields.io/badge/Status-Ativo-success?style=flat-square) |
+| **Seguidores** | ![Seguidores](https://img.shields.io/github/followers/Master55556?style=flat-square&color=blue) |
+| **Estrelas nos Repositórios** | ![Estrelas](https://img.shields.io/github/stars/Master55556?style=flat-square&color=yellow) |
+| **Visualizações no Perfil** | ![Views](https://komarev.com/ghvc/?username=Master55556&color=green&style=flat-square&label=VISITAS) |

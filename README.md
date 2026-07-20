@@ -34,19 +34,25 @@ Sou apaixonado pela área da segurança digital, com um foco prático em testes 
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)
 
 **Bases de Dados (SQL)**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-**Ferramentas, Sistemas & Conceitos**
+**Algoritmos & Teoria de Grafos**
+![DFS](https://img.shields.io/badge/DFS_%2F_Profundidade-3F51B5?style=for-the-badge)
+![BFS](https://img.shields.io/badge/BFS_%2F_Largura-009688?style=for-the-badge)
+![Dijkstra](https://img.shields.io/badge/Dijkstra-FF9800?style=for-the-badge)
+![Ordenação](https://img.shields.io/badge/Sorting_%2F_Ordenação-795548?style=for-the-badge)
+
+**Bibliotecas & Ferramentas**
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=portswigger&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=microsoftpowerbi&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Algoritmos](https://img.shields.io/badge/Algoritmos-3F51B5?style=for-the-badge&logo=hackerrank&logoColor=white)
+
 ---
 
 ### Projetos Académicos em Destaque

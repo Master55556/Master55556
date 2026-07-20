@@ -41,7 +41,7 @@ Sou apaixonado pela área da segurança digital, com um foco prático em testes 
 ### Projetos Académicos em Destaque
 
 * **Laboratório de Vulnerabilidades Web:** Testes laboratoriais focados no **OWASP Top 10** usando ambientes controlados como o *OWASP Juice Shop* e aprofundamento na ferramenta **Burp Suite**.
-* **Sistema Cliente-Servidor (Pizzaria):** Aplicação distribuída *multi-threaded* simulando a gestão de pedidos e estafetas concorrentes, desenvolvida inicialmente com **Sockets** e evoluída para **gRPC**.
+* **Sistema Cliente-Servidor:** Aplicação distribuída *multi-threaded* simulando a gestão de pedidos e estafetas concorrentes, desenvolvida inicialmente com **Sockets** e evoluída para **gRPC**.
 * **Dashboard de Criptomoedas:** Projeto final focado na manipulação, análise e visualização de dados de mercado utilizando o **Power BI**.
 * **Web Acessível:** Website adaptado e estruturado com base nas diretrizes internacionais de acessibilidade do **W3C**.
 * **Jogo 3D Maze:** Jogo tridimensional interativo em ambiente web desenvolvido com **JavaScript** e a biblioteca **Three.js**. *(Disponível apenas em repositório privado por motivos de proteção de propriedade intelectual e integridade académica)*.

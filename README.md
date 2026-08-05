@@ -72,23 +72,15 @@ Olá! Sou o **João Silva**, licenciado em Engenharia Informática e atualmente 
   <table border="0">
     <tr>
       <td width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=Master55556&show_icons=true&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Stats" />
+        <img src="https://github-readme-stats.vercel.app/api?username=Master55556&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" width="100%" alt="GitHub Stats" />
       </td>
       <td width="50%">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Master55556&layout=compact&theme=tokyonight&hide_border=true" width="100%" alt="Top Languages" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Master55556&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" width="100%" alt="Top Languages" />
       </td>
     </tr>
   </table>
 
   <br />
 
-  <img src="https://streak-stats.demolab.com/?user=Master55556&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Master55556&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
-<div align="center">
-  <sub><i>"Security is a process, not a product." — Bruce Schneier</i></sub>
+  <img src="https://streak-stats.demolab.com/?user=Master55556&theme=tokyonight&hide_border=true&v=1" alt="GitHub Streak" />
 </div>

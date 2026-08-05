@@ -68,19 +68,4 @@ Olá! Sou o **João Silva**, licenciado em Engenharia Informática e atualmente 
 
 ### Estatísticas do GitHub
 
-<div align="center">
-  <table border="0">
-    <tr>
-      <td width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=Master55556&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" width="100%" alt="GitHub Stats" />
-      </td>
-      <td width="50%">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Master55556&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" width="100%" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
-
-  <br />
-
-  <img src="https://streak-stats.demolab.com/?user=Master55556&theme=tokyonight&hide_border=true&v=1" alt="GitHub Streak" />
-</div>
+<p align="left"> <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Master55556&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" /> <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=Master55556&theme=tokyonight&hide_border=true" /> </p> <p align="left"> <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Master55556&layout=compact&theme=tokyonight&hide_border=true" /> </p>

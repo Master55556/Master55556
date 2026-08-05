@@ -22,34 +22,34 @@
 
 ---
 
-### 🛡️ Sobre Mim
+### Sobre Mim
 
 Olá! Sou o **João Silva**, licenciado em Engenharia Informática e atualmente a frequentar o **Mestrado em Cibersegurança**. 
 
-* 🔒 **Foco Principal:** Segurança digital, testes de penetração web (*Web Pentesting*) e análise de vulnerabilidades (**OWASP Top 10**).
-* ⚙️ **Interesses:** Desenvolvimento de sistemas distribuídos seguros, arquiteturas resilientes e automação.
-* 🎯 **Objetivo:** Evoluir continuamente no cruzamento entre Engenharia de Software e Segurança da Informação.
+* **Foco Principal:** Segurança digital, testes de penetração web (*Web Pentesting*) e análise de vulnerabilidades (**OWASP Top 10**).
+* **Interesses:** Desenvolvimento de sistemas distribuídos seguros, arquiteturas resilientes e automação.
+* **Objetivo:** Evoluir continuamente no cruzamento entre Engenharia de Software e Segurança da Informação.
 
 ---
 
-### 🧰 Tecnologias & Ferramentas
+### Tecnologias & Ferramentas
 
-#### 💻 Linguagens & Frameworks
+#### Linguagens & Frameworks
 <p>
   <img src="https://skillicons.dev/icons?i=c,cpp,cs,ts,js,py" alt="Languages" />
 </p>
 
-#### 🛡️ Cibersegurança & Análise
+#### Cibersegurança & Análise
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=portswigger&logoColor=white)
 ![OWASP](https://img.shields.io/badge/OWASP_Top_10-000000?style=for-the-badge&logo=owasp&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-#### 📊 Bases de Dados, Visualização & Outros
+#### Bases de Dados, Visualização & Outros
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,sqlite,git,threejs,powerbi" alt="Tools & DBs" />
 </p>
 
-#### 📐 Algoritmos & Teoria de Grafos
+#### Algoritmos & Teoria de Grafos
 ![DFS](https://img.shields.io/badge/DFS_%2F_Profundidade-3F51B5?style=for-the-badge)
 ![BFS](https://img.shields.io/badge/BFS_%2F_Largura-009688?style=for-the-badge)
 ![Dijkstra](https://img.shields.io/badge/Dijkstra-FF9800?style=for-the-badge)
@@ -57,26 +57,26 @@ Olá! Sou o **João Silva**, licenciado em Engenharia Informática e atualmente 
 
 ---
 
-### 🚀 Projetos Académicos em Destaque
+### Projetos Académicos em Destaque
 
-> 🔍 **Laboratório de Vulnerabilidades Web**
+> **Laboratório de Vulnerabilidades Web**
 > Testes laboratoriais focados no **OWASP Top 10** em ambientes controlados (*OWASP Juice Shop*), explorando técnicas de mitigação e auditoria com **Burp Suite**.
 
-> 🌐 **Sistema Cliente-Servidor Seguro**
+> **Sistema Cliente-Servidor Seguro**
 > Aplicação distribuída *multi-threaded* simulando a gestão de pedidos e estafetas concorrentes. Desenvolvida inicialmente com **Sockets** e migrada para **gRPC**.
 
-> 📊 **Dashboard de Criptomoedas**
+> **Dashboard de Criptomoedas**
 > Projeto de engenharia de dados focado na manipulação, análise e visualização de dados do mercado de ativos digitais utilizando **Power BI**.
 
-> 🎮 **Jogo 3D Maze**
+> **Jogo 3D Maze**
 > Jogo tridimensional interativo para web desenvolvido em **JavaScript** nativo e **Three.js**. *(Repositório privado por motivos académicos)*.
 
-> ♿ **Web Acessível**
+> **Web Acessível**
 > Website acessível estruturado com base nas diretrizes internacionais de acessibilidade **W3C (WCAG)**.
 
 ---
 
-### 📊 Estatísticas do GitHub
+### Estatísticas do GitHub
 
 <div align="center">
   <table border="0">

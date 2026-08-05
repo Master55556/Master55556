@@ -1,21 +1,11 @@
 <div align="center">
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=236AD3&center=true&vCenter=true&width=500&lines=Ol%C3%A1%2C+sou+o+Jo%C3%A3o+Silva!+👋;Mestrando+em+Ciberseguran%C3%A7a;Licenciado+em+Engenharia+Inform%C3%A1tica" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=236AD3&center=true&vCenter=true&width=500&lines=Ola!+Sou+o+Joao+Silva;Mestrando+em+Ciberseguranca;Licenciado+em+Engenharia+Informatica" alt="Typing SVG" />
   </a>
 
   <p align="center">
     <strong>Cybersecurity Enthusiast | Web Pentesting | Distributed Systems</strong>
-  </p>
-
-  <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=Master55556&color=236ad3&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-    <a href="https://github.com/Master55556?tab=repositories&sort=stargazers">
-      <img src="https://custom-icon-badges.demolab.com/github/stars/Master55556?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas" alt="Estrelas" />
-    </a>
-    <a href="https://github.com/Master55556?tab=followers">
-      <img src="https://custom-icon-badges.demolab.com/github/followers/Master55556?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white" alt="Seguidores" />
-    </a>
   </p>
 
 </div>
@@ -92,6 +82,8 @@ Olá! Sou o **João Silva**, licenciado em Engenharia Informática e atualmente 
 
   <br />
 
+  <img src="https://streak-stats.demolab.com/?user=Master55556&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Master55556&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 

@@ -55,10 +55,12 @@ Olá! Sou o **João Silva**, licenciado em Engenharia Informática e atualmente 
 </p>
 
 #### Algoritmos & Teoria de Grafos
-![DFS](https://img.shields.io/badge/DFS_%2F_Profundidade-3F51B5?style=for-the-badge)
-![BFS](https://img.shields.io/badge/BFS_%2F_Largura-009688?style=for-the-badge)
-![Dijkstra](https://img.shields.io/badge/Dijkstra-FF9800?style=for-the-badge)
-![Ordenação](https://img.shields.io/badge/Sorting_%2F_Orden%C3%A7%C3%A3o-795548?style=for-the-badge)
+<p>
+  <img src="https://img.shields.io/badge/DFS_%2F_Profundidade-3F51B5?style=for-the-badge" alt="DFS" />
+  <img src="https://img.shields.io/badge/BFS_%2F_Largura-009688?style=for-the-badge" alt="BFS" />
+  <img src="https://img.shields.io/badge/Dijkstra-FF9800?style=for-the-badge" alt="Dijkstra" />
+  <img src="https://img.shields.io/badge/Sorting_%2F_Orden%C3%A7%C3%A3o-795548?style=for-the-badge" alt="Ordenação" />
+</p>
 
 ---
 

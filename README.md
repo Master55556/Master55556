@@ -10,6 +10,33 @@
 
 </div>
 
+
+<div align="center">
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=236AD3&center=true&vCenter=true&width=500&lines=Ola!+Sou+o+Joao+Silva;Mestrado+em+Ciberseguranca;Licenciado+em+Informatica" alt="Typing SVG" />
+  </a>
+
+  <p align="center">
+    <strong>Cybersecurity Enthusiast | Web Pentesting | Distributed Systems</strong>
+  </p>
+
+  <p align="center">
+    <a href="https://github.com/Master55556?tab=repositories&sort=stargazers">
+      <img src="https://custom-icon-badges.demolab.com/github/stars/Master55556?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=Estrelas" alt="Estrelas" />
+    </a>
+    <a href="https://github.com/Master55556?tab=followers">
+      <img src="https://custom-icon-badges.demolab.com/github/followers/Master55556?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white" alt="Seguidores" />
+    </a>
+    <a href="https://linkedin.com/in/TEU-LINKEDIN-AQUI" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:TEU_EMAIL_AQUI@example.com">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+  </p>
+
+</div>
 ---
 
 ### Sobre Mim

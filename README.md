@@ -50,5 +50,3 @@ A web application built to support users with disabilities, following W3C (WCAG)
 
 An interactive 3D browser game built with JavaScript and Three.js, tackling 3D programming logic, core computer-graphics concepts and in-browser performance optimization. (Private repository — restricted for IP protection and academic-integrity reasons.)
 
-GitHub Stats
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=Master55556&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats"/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Master55556&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Langs"/> </p> <p align="center"> <img src="https://streak-stats.demolab.com/?user=Master55556&theme=tokyonight&hide_border=true" alt="GitHub Streak"/> </p>

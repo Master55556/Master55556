@@ -10,7 +10,7 @@ Hi, I'm João Silva — a Computer Engineering graduate currently completing an 
 Education
  ESTG — Instituto Politécnico de Viana do Castelo (IPVC)
 
-MSc in Cybersecurity (in progress)
+MSc in Cybersecurity | 2024 – 2026
 
 A technical, hands-on programme covering:
 

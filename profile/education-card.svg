@@ -4,7 +4,7 @@
   <rect x="0" y="0" width="430" height="3" rx="2" fill="#236AD3"/>
   <rect x="22" y="18" width="96" height="20" rx="4" fill="#0d2824" stroke="#10b981" stroke-opacity="0.45"/>
   <text x="70" y="32" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#10b981">2024 – 2026</text>
-  <text x="308" y="32" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b">IN PROGRESS</text>
+  <text x="315" y="32" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b">COMPLETED</text>
   <text x="22" y="64" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">MSc in Cybersecurity</text>
   <text x="22" y="84" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="600" fill="#38bdf8">ESTG — Instituto Politécnico de Viana do Castelo</text>
   <line x1="22" y1="98" x2="408" y2="98" stroke="#1e293b" stroke-width="1"/>

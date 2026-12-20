@@ -150,7 +150,7 @@ def gen_header():
 
   <!-- Nome e título -->
   <text x="36" y="96" font-family="{FONT_SANS}" font-size="40" font-weight="800" fill="{C['text']}" letter-spacing="-0.8">João Silva</text>
-  <text x="36" y="126" font-family="{FONT_SANS}" font-size="16" font-weight="500" fill="{C['cyan']}">MSc Student in Cybersecurity  ·  BSc in Computer Engineering</text>
+  <text x="36" y="126" font-family="{FONT_SANS}" font-size="16" font-weight="500" fill="{C['cyan']}">MSc in Cybersecurity  ·  BSc in Computer Engineering</text>
   <text x="36" y="149" font-family="{FONT_SANS}" font-size="13" fill="{C['muted']}">Building resilient distributed systems &amp; GDPR-compliant edge security architectures.</text>
 
   <!-- Pills -->
@@ -203,7 +203,7 @@ def gen_about_card():
   <rect x="0" y="16" width="4" height="204" rx="2" fill="{C['primary']}"/>
 
   <text x="28" y="38" font-family="{FONT_SANS}" font-size="14" fill="{C['text']}">
-    Computer Engineering graduate currently completing an <tspan font-weight="700" fill="{C['cyan']}">MSc in Cybersecurity</tspan>, combining a strong foundation
+    Holding an <tspan font-weight="700" fill="{C['cyan']}">MSc in Cybersecurity</tspan> and a BSc in Computer Engineering, combining a strong foundation
   </text>
   <text x="28" y="60" font-family="{FONT_SANS}" font-size="14" fill="{C['muted']}">
     in algorithms, data structures, and computer architecture with a hands-on focus on application security.
@@ -248,7 +248,7 @@ def gen_education_card():
   <rect x="0" y="0" width="430" height="3" rx="2" fill="{C['primary']}"/>
   <rect x="22" y="18" width="96" height="20" rx="4" fill="#0d2824" stroke="#10b981" stroke-opacity="0.45"/>
   <text x="70" y="32" text-anchor="middle" font-family="{FONT_MONO}" font-size="10" font-weight="700" fill="{C['green']}">2024 – 2026</text>
-  <text x="308" y="32" font-family="{FONT_MONO}" font-size="10.5" fill="{C['dim']}">IN PROGRESS</text>
+  <text x="315" y="32" font-family="{FONT_MONO}" font-size="10.5" fill="{C['dim']}">COMPLETED</text>
   <text x="22" y="64" font-family="{FONT_SANS}" font-size="17" font-weight="700" fill="{C['text']}">MSc in Cybersecurity</text>
   <text x="22" y="84" font-family="{FONT_SANS}" font-size="12.5" font-weight="600" fill="{C['cyan']}">ESTG — Instituto Politécnico de Viana do Castelo</text>
   <line x1="22" y1="98" x2="408" y2="98" stroke="{C['border']}" stroke-width="1"/>

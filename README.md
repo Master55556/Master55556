@@ -5,6 +5,7 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/jo%C3%A3o-silva-5bb8b1201/"><img src="https://img.shields.io/badge/LINKEDIN-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
+<a href="http://hdl.handle.net/20.500.11960/5179"><img src="https://img.shields.io/badge/MSC%20THESIS-38bdf8?style=for-the-badge&logo=readthedocs&logoColor=0b1120" alt="MSc Thesis" /></a>
 <a href="https://github.com/Master55556?tab=repositories&sort=stargazers"><img src="https://custom-icon-badges.demolab.com/github/stars/Master55556?color=236ad3&style=for-the-badge&labelColor=0f172a&logo=star&label=STARS" alt="Stars" /></a>
 <a href="https://github.com/Master55556?tab=followers"><img src="https://custom-icon-badges.demolab.com/github/followers/Master55556?color=236ad3&labelColor=0f172a&style=for-the-badge&logo=github&label=FOLLOWERS&logoColor=38bdf8" alt="Followers" /></a>
 <a href="I know you saw it when you inspected the element to try and look :)"><img src="https://img.shields.io/badge/EMAIL-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
@@ -26,7 +27,7 @@
 ## <img src="profile/title-projects.svg" width="880" alt="03 / Featured Projects" />
 
 <p align="center">
-  <a href="https://github.com/Master55556"><img src="profile/project-sentinel.svg" width="880" alt="Sentinel Edge — MSc Thesis" /></a>
+  <a href="http://hdl.handle.net/20.500.11960/5179"><img src="profile/project-sentinel.svg" width="880" alt="Sentinel Edge — MSc Thesis" /></a>
 </p>
 
 <p align="center">
@@ -73,6 +74,7 @@
 <p><em>Open to collaborations in application security, distributed systems, and privacy-preserving architectures.</em></p>
 
 <a href="https://www.linkedin.com/in/jo%C3%A3o-silva-5bb8b1201/">LinkedIn</a> ·
+<a href="http://hdl.handle.net/20.500.11960/5179">MSc Thesis</a> ·
 <a href="https://github.com/Master55556?tab=repositories">Repositories</a>
 
 <br/><br/>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="225" viewBox="0 0 880 225">
+  <!-- IPVC -->
+  <rect x="0" y="0" width="430" height="225" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="0" y="0" width="430" height="3" rx="2" fill="#236AD3"/>
+  <rect x="22" y="18" width="96" height="20" rx="4" fill="#0d2824" stroke="#10b981" stroke-opacity="0.45"/>
+  <text x="70" y="32" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#10b981">2024 – 2026</text>
+  <text x="308" y="32" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b">IN PROGRESS</text>
+  <text x="22" y="64" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">MSc in Cybersecurity</text>
+  <text x="22" y="84" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="600" fill="#38bdf8">ESTG — Instituto Politécnico de Viana do Castelo</text>
+  <line x1="22" y1="98" x2="408" y2="98" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="26" cy="118" r="2.3" fill="#38bdf8"/>
+  <text x="37" y="122" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94a3b8">Web Application Security — OWASP Top 10, Juice Shop, Burp Suite</text>
+  <circle cx="26" cy="141" r="2.3" fill="#38bdf8"/>
+  <text x="37" y="145" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94a3b8">Attack Analysis &amp; Ethical Hacking — vector simulation &amp; sys/net sec</text>
+  <circle cx="26" cy="164" r="2.3" fill="#38bdf8"/>
+  <text x="37" y="168" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94a3b8">Information Security Management — ISMS planning &amp; design</text>
+  <circle cx="26" cy="187" r="2.3" fill="#38bdf8"/>
+  <text x="37" y="191" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94a3b8">Digital Forensics — incident analysis and response</text>
+
+  <!-- UTAD -->
+  <rect x="450" y="0" width="430" height="225" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="450" y="0" width="430" height="3" rx="2" fill="#38bdf8"/>
+  <rect x="472" y="18" width="96" height="20" rx="4" fill="#132347" stroke="#236AD3" stroke-opacity="0.5"/>
+  <text x="520" y="32" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#38bdf8">2020 – 2024</text>
+  <text x="765" y="32" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b">COMPLETED</text>
+  <text x="472" y="64" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">BSc in Computer Engineering</text>
+  <text x="472" y="84" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="600" fill="#38bdf8">Univ. de Trás-os-Montes e Alto Douro (UTAD)</text>
+  <line x1="472" y1="98" x2="858" y2="98" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="476" cy="118" r="2.3" fill="#38bdf8"/>
+  <text x="487" y="122" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94a3b8">Algorithms, Data Structures &amp; Computer Architecture</text>
+  <circle cx="476" cy="141" r="2.3" fill="#38bdf8"/>
+  <text x="487" y="145" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94a3b8">Distributed Systems, Computer Networks &amp; Sockets / gRPC</text>
+  <circle cx="476" cy="164" r="2.3" fill="#38bdf8"/>
+  <text x="487" y="168" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94a3b8">Software Engineering, Databases (SQL) &amp; Mobile Development</text>
+  <circle cx="476" cy="187" r="2.3" fill="#38bdf8"/>
+  <text x="487" y="191" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#94a3b8">Capstone: End-to-end Crypto Market Analytics &amp; Power BI</text>
+</svg>

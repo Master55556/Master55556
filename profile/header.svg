@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="215" viewBox="0 0 880 215">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090f1d"/>
+      <stop offset="60%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111f3d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#236AD3" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#236AD3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#236AD3"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#236AD3" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="880" height="215" rx="14" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="1.2"/>
+  <rect width="880" height="215" rx="14" fill="url(#grid)"/>
+  <rect width="880" height="215" rx="14" fill="url(#glow)"/>
+  <rect x="0" y="0" width="880" height="3" rx="2" fill="url(#accentLine)"/>
+
+  <!-- Barra estilo terminal -->
+  <circle cx="32" cy="28" r="4.5" fill="#ef4444" opacity="0.85"/>
+  <circle cx="48" cy="28" r="4.5" fill="#f59e0b" opacity="0.85"/>
+  <circle cx="64" cy="28" r="4.5" fill="#10b981" opacity="0.85"/>
+  <text x="84" y="32" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#64748b">master55556@github:~/profile</text>
+
+  <!-- Badge de estado -->
+  <rect x="655" y="16" width="195" height="24" rx="12" fill="#0d2824" stroke="#10b981" stroke-opacity="0.45"/>
+  <circle cx="671" cy="28" r="3.5" fill="#10b981"/>
+  <text x="683" y="32" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#10b981">MSc CYBERSECURITY · IPVC</text>
+
+  <!-- Nome e título -->
+  <text x="36" y="96" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="40" font-weight="800" fill="#f1f5f9" letter-spacing="-0.8">João Silva</text>
+  <text x="36" y="126" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="500" fill="#38bdf8">MSc Student in Cybersecurity  ·  BSc in Computer Engineering</text>
+  <text x="36" y="149" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#94a3b8">Building resilient distributed systems &amp; GDPR-compliant edge security architectures.</text>
+
+  <!-- Pills -->
+  <rect x="36.0" y="166" width="113.2" height="22" rx="5" fill="#16223a" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="92.6" y="180.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#38bdf8">Web Pentesting</text>
+  <rect x="157.2" y="166" width="58.8" height="22" rx="5" fill="#16223a" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="186.6" y="180.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#38bdf8">AppSec</text>
+  <rect x="224.0" y="166" width="147.2" height="22" rx="5" fill="#16223a" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="297.6" y="180.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#38bdf8">Distributed Systems</text>
+  <rect x="379.2" y="166" width="92.8" height="22" rx="5" fill="#16223a" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="425.6" y="180.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#38bdf8">Multi-Cloud</text>
+  <rect x="480.0" y="166" width="45.2" height="22" rx="5" fill="#16223a" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="502.6" y="180.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#38bdf8">GDPR</text>
+</svg>

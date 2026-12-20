@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="184" viewBox="0 0 430 184">
+  <rect width="430" height="184" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="22" y="18" width="86.0" height="20" rx="4" fill="#132347" stroke="#1e3a5f"/>
+  <text x="65.0" y="31.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#38bdf8">APPSEC LAB</text>
+  <text x="398" y="32" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#64748b">↗</text>
+
+  <text x="22" y="61" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700" fill="#f1f5f9">Web Vulnerability Lab</text>
+  <text x="22" y="84" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" fill="#94a3b8">Hands-on OWASP Top 10 testing in controlled lab</text><text x="22" y="102" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" fill="#94a3b8">environments (OWASP Juice Shop) — exploring real attack</text><text x="22" y="120" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" fill="#94a3b8">vectors, mitigations, and manual auditing with Burp</text>
+  <rect x="22.0" y="144" width="99.6" height="22" rx="5" fill="#16223a" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="71.8" y="158.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#38bdf8">OWASP Top 10</text>
+  <rect x="129.6" y="144" width="86.0" height="22" rx="5" fill="#16223a" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="172.6" y="158.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#38bdf8">Burp Suite</text>
+  <rect x="223.6" y="144" width="86.0" height="22" rx="5" fill="#16223a" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="266.6" y="158.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#38bdf8">Juice Shop</text>
+  <rect x="317.6" y="144" width="86.0" height="22" rx="5" fill="#16223a" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="360.6" y="158.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#38bdf8">Pentesting</text>
+</svg>

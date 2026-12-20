@@ -1,52 +1,82 @@
-<div align="center"> <a href="https://github.com/DenverCoder1/readme-typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=236AD3&center=true&vCenter=true&width=500&lines=Hi!+I'm+Joao+Silva;MSc+Student+in+Cybersecurity;BSc+in+Computer+Engineering" alt="Typing SVG" /> </a> <p align="center"> <strong>Cybersecurity Enthusiast | Web Pentesting | Distributed Systems | Cloud</strong> </p> <p align="center"> <a href="https://github.com/Master55556?tab=repositories&sort=stargazers"> <img src="https://custom-icon-badges.demolab.com/github/stars/Master55556?color=236ad3&style=for-the-badge&labelColor=1155ba&logo=star&label=Stars" alt="Stars" /> </a> <a href="https://github.com/Master55556?tab=followers"> <img src="https://custom-icon-badges.demolab.com/github/followers/Master55556?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Followers&logoColor=white" alt="Followers" /> </a> <a href="https://www.linkedin.com/in/joão-silva-5bb8b1201/" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-236AD3?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="I know you saw it when you inspected the element to try and look :)"> <img src="https://img.shields.io/badge/Email-236AD3?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /> </a> </p></div>
-About Me
+<div align="center">
 
-Hi, I'm João Silva — a Computer Engineering graduate currently completing an MSc in Cybersecurity. I have a solid foundation in algorithms, data structures and computer architecture, with a practical focus on application security.
+<img src="profile/header.svg" width="100%" alt="João Silva — MSc in Cybersecurity & BSc in Computer Engineering" />
 
- MSc Thesis — Sentinel Edge: a TypeScript/Node.js middleware for GDPR-compliant PII detection and data-sovereignty enforcement across multi-cloud environments. Formal title: "Edge-Based Sticky Policies for GDPR Compliance in Multi-Cloud Environments"
- Currently exploring: Zero-Trust architectures, threat modeling and application-level pentesting.
- Open to: collaborations in application security and distributed systems.
- Ask me about: OWASP Top 10, GDPR/data-privacy compliance, infrastructure hardening and network-traffic analysis.
-Education
- ESTG — Instituto Politécnico de Viana do Castelo (IPVC)
+<br/>
 
-MSc in Cybersecurity | 2024 – 2026
+<a href="https://www.linkedin.com/in/jo%C3%A3o-silva-5bb8b1201/"><img src="https://img.shields.io/badge/LINKEDIN-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
+<a href="https://github.com/Master55556?tab=repositories&sort=stargazers"><img src="https://custom-icon-badges.demolab.com/github/stars/Master55556?color=236ad3&style=for-the-badge&labelColor=0f172a&logo=star&label=STARS" alt="Stars" /></a>
+<a href="https://github.com/Master55556?tab=followers"><img src="https://custom-icon-badges.demolab.com/github/followers/Master55556?color=236ad3&labelColor=0f172a&style=for-the-badge&logo=github&label=FOLLOWERS&logoColor=38bdf8" alt="Followers" /></a>
+<a href="I know you saw it when you inspected the element to try and look :)"><img src="https://img.shields.io/badge/EMAIL-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
 
-A technical, hands-on programme covering:
+</div>
 
-Web Application Security — OWASP Top 10, hands-on labs (OWASP Juice Shop), Burp Suite
-Attack Analysis & Ethical Hacking — attack-vector simulation, network & systems security
-Information Security Management — ISMS planning and design
-Digital Forensics — incident analysis and response
-🏫 Universidade de Trás-os-Montes e Alto Douro (UTAD)
+## <img src="profile/title-about.svg" width="880" alt="01 / About Me" />
 
-BSc in Computer Engineering | 2020 – 2024
+<p align="center">
+  <img src="profile/about-card.svg" width="880" alt="About João Silva — MSc Cybersecurity, Sentinel Edge thesis, AppSec & Distributed Systems" />
+</p>
 
-Tech Stack & Tools
-Cybersecurity & Auditing
-<p> <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" /> <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=portswigger&logoColor=white" alt="Burp Suite" /> <img src="https://img.shields.io/badge/OWASP_Top_10-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP" /> <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge" alt="Wireshark" /> <img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge" alt="Nmap" /> <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge" alt="Metasploit" /> <img src="https://img.shields.io/badge/Ethical_Hacking-236AD3?style=for-the-badge" alt="Ethical Hacking" /> <img src="https://img.shields.io/badge/Penetration_Testing-236AD3?style=for-the-badge" alt="Penetration Testing" /> <img src="https://img.shields.io/badge/Digital_Forensics-236AD3?style=for-the-badge" alt="Digital Forensics" /> <img src="https://img.shields.io/badge/Information_Security-236AD3?style=for-the-badge" alt="Information Security" /> </p>
-Languages & Development
-<p> <img src="https://skillicons.dev/icons?i=py,c,cpp,cs,ts,js,threejs" alt="Languages" /> </p> <p> <img src="https://img.shields.io/badge/gRPC-236AD3?style=for-the-badge" alt="gRPC" /> <img src="https://img.shields.io/badge/Sockets-236AD3?style=for-the-badge" alt="Sockets" /> <img src="https://img.shields.io/badge/Algorithms_%26_Data_Structures-236AD3?style=for-the-badge" alt="Algorithms & Data Structures" /> <img src="https://img.shields.io/badge/Mobile_App_Development-236AD3?style=for-the-badge" alt="Mobile App Development" /> </p>
-Infrastructure, Data & Other
-<p> <img src="https://skillicons.dev/icons?i=docker,postgres,sqlite,git" alt="Tools & DBs" /> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server" /> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=microsoftpowerbi&logoColor=black" alt="Power BI" /> </p>
-Featured Projects
-Web Vulnerability Lab
+## <img src="profile/title-education.svg" width="880" alt="02 / Education" />
 
-Hands-on OWASP Top 10 testing in controlled lab environments (OWASP Juice Shop) — exploring real attack vectors, mitigation techniques and manual security auditing with Burp Suite.
+<p align="center">
+  <img src="profile/education-card.svg" width="880" alt="MSc in Cybersecurity at IPVC (ESTG) and BSc in Computer Engineering at UTAD" />
+</p>
 
-Secure Client-Server System
+## <img src="profile/title-projects.svg" width="880" alt="03 / Featured Projects" />
 
-Multi-threaded distributed system simulating a pizzeria's order-management flow, letting multiple couriers connect simultaneously to view and manage their assigned orders. Built first with raw Sockets, then evolved to gRPC for more structured, resilient communication.
+<p align="center">
+  <a href="https://github.com/Master55556"><img src="profile/project-sentinel.svg" width="880" alt="Sentinel Edge — MSc Thesis" /></a>
+</p>
 
-Crypto Dashboard
+<p align="center">
+  <a href="https://github.com/Master55556"><img src="profile/project-vulnlab.svg" width="49%" alt="Web Vulnerability Lab" /></a>
+  <a href="https://github.com/Master55556"><img src="profile/project-clientserver.svg" width="49%" alt="Secure Client-Server System" /></a>
+  <a href="https://github.com/Master55556"><img src="profile/project-crypto.svg" width="49%" alt="Crypto Dashboard" /></a>
+  <a href="https://github.com/Master55556"><img src="profile/project-accessible.svg" width="49%" alt="Accessible Web Platform" /></a>
+</p>
 
-Final undergraduate project focused on collecting, analyzing and visualizing cryptocurrency market data with Power BI — strengthened teamwork and end-to-end data-analysis/visualization skills.
+## <img src="profile/title-stack.svg" width="880" alt="04 / Tech Stack & Tools" />
 
-Accessible Web Platform
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,cs,ts,js,nodejs,threejs,docker,postgres,sqlite,git,linux&theme=dark&perline=13" alt="Python, C, C++, C#, TypeScript, JavaScript, Node.js, Three.js, Docker, PostgreSQL, SQLite, Git, Linux" />
+</p>
 
-A web application built to support users with disabilities, following W3C (WCAG) accessibility guidelines — deepened my understanding of real-world digital-accessibility needs.
+◆ **CYBERSECURITY & AUDITING**<br>
+<kbd>Kali Linux</kbd> <kbd>Burp Suite</kbd> <kbd>OWASP Top 10</kbd> <kbd>Wireshark</kbd> <kbd>Nmap</kbd> <kbd>Metasploit</kbd> <kbd>Ethical Hacking</kbd> <kbd>Penetration Testing</kbd> <kbd>Digital Forensics</kbd> <kbd>ISMS</kbd>
 
-3D Maze Game
+◆ **LANGUAGES & DEVELOPMENT**<br>
+<kbd>Python</kbd> <kbd>C</kbd> <kbd>C++</kbd> <kbd>C#</kbd> <kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>Node.js</kbd> <kbd>Three.js</kbd> <kbd>gRPC</kbd> <kbd>Sockets</kbd> <kbd>Algorithms & Data Structures</kbd> <kbd>Mobile Dev</kbd>
 
-An interactive 3D browser game built with JavaScript and Three.js, tackling 3D programming logic, core computer-graphics concepts and in-browser performance optimization. (Private repository — restricted for IP protection and academic-integrity reasons.)
+◆ **INFRASTRUCTURE, DATA & PRIVACY**<br>
+<kbd>Docker</kbd> <kbd>PostgreSQL</kbd> <kbd>SQLite</kbd> <kbd>SQL Server</kbd> <kbd>Git</kbd> <kbd>Power BI</kbd> <kbd>Multi-Cloud</kbd> <kbd>GDPR Compliance</kbd>
 
+## <img src="profile/title-stats.svg" width="880" alt="05 / GitHub Activity" />
+
+<p align="center">
+  <img src="profile/stats.svg" width="880" alt="GitHub Statistics" />
+</p>
+<p align="center">
+  <img src="profile/langs.svg" width="880" alt="Most Used Languages" />
+</p>
+<p align="center">
+  <img src="profile/heatmap.svg" width="880" alt="Contribution Heatmap" />
+</p>
+<p align="center">
+  <img src="profile/heatmap-3d.svg" width="880" alt="3D Isometric Contribution Graph" />
+</p>
+
+## <img src="profile/title-contact.svg" width="880" alt="06 / Contact" />
+
+<div align="center">
+
+<p><em>Open to collaborations in application security, distributed systems, and privacy-preserving architectures.</em></p>
+
+<a href="https://www.linkedin.com/in/jo%C3%A3o-silva-5bb8b1201/">LinkedIn</a> ·
+<a href="https://github.com/Master55556?tab=repositories">Repositories</a>
+
+<br/><br/>
+
+<img src="profile/footer.svg" width="100%" alt="EOF — Thanks for visiting" />
+
+</div>
